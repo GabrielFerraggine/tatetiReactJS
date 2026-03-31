@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function Avatar({ url = "https://placehold.co/100" }) {
+export default function Avatar({ url = "https://picsum.photos/100" }) {
     const [isEditingImg, setIsEditingImg] = useState(false);
     const [avatarURL, setAvatarURL] = useState(url);
 
